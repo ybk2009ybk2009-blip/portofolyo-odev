@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yaman Berk KAVAKLI | İletişim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">Yaman Berk<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html" class="active">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container page-content">
+      <h1 class="section-title">İletişim</h1>
+      <p class="lead-text">
+        Projelerim hakkında konuşmak veya benimle iletişime geçmek için
+        aşağıdaki bilgileri ya da formu kullanabilirsiniz.
+      </p>
+
+      <div class="contact-layout">
+        <aside class="contact-info-card">
+          <h2>İletişim Bilgilerim</h2>
+          <div class="contact-detail">
+            <strong>Telefon:</strong>
+            <a href="tel:05538686925">0553 868 69 25</a>
+          </div>
+          <div class="contact-detail">
+            <strong>E-posta:</strong>
+            <a href="mailto:ybk2009ybk2009@gmail.com">ybk2009ybk2009@gmail.com</a>
+          </div>
+          <div class="contact-detail">
+            <strong>Konum:</strong>
+            <span>Salihli / Manisa</span>
+          </div>
+          <div class="contact-detail">
+            <strong>Üniversite:</strong>
+            <span>Batman Üniversitesi (Bilgisayar Müh. 1. Sınıf)</span>
+          </div>
+        </aside>
+
+        <section class="contact-wrapper">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="fullName">Ad Soyad</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Adınız ve soyadınız"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-posta Adresi</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="ornek@mail.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Konu</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Mesajınızın konusu"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mesajınız</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Mesajınızı buraya yazınız..."
+              ></textarea>
+            </div>
+
+            <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-primary">Mesajı Gönder</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; <span id="currentYear"></span> Yaman Berk KAVAKLI | Salihli /
+          Manisa
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

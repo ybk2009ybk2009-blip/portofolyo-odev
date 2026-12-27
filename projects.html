@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yaman Berk KAVAKLI | Projelerim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">Yaman Berk<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html" class="active">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container page-content">
+      <h1 class="section-title">Projelerim</h1>
+      <p class="lead-text">
+        Geliştirdiğim yazılım ve donanım projelerimi aşağıda inceleyebilirsiniz.
+        Etkileşimleri görmek için kartların üzerine gelin.
+      </p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-img-wrapper">
+            <img
+              src="images/proje1.jpg"
+              alt="Barkod Sistemi Projesi"
+              onerror="this.src='https://placehold.co/600x380/083344/2dd4bf?text=Barkod+Sistemi'"
+            />
+          </div>
+          <div class="project-body">
+            <h3>1. Barkod Sistemi</h3>
+            <p>
+              Ürünlerin hızlı bir şekilde kaydedilmesi, stok takibinin yapılması
+              ve barkod okuma süreçlerinin dijitalleştirilmesi amacıyla
+              tasarlanan pratik otomasyon sistemi.
+            </p>
+            <div class="project-tags">
+              <span>Otomasyon</span>
+              <span>Veri Takibi</span>
+              <span>Sistem Tasarımı</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrapper">
+            <img
+              src="images/proje2.jpg"
+              alt="Fren Basıncına Bağlı Stop Lambası Projesi"
+              onerror="this.src='https://placehold.co/600x380/134e4a/5eead4?text=Fren+Basincina+Bagli+Stop+Lambasi'"
+            />
+          </div>
+          <div class="project-body">
+            <h3>2. Fren Basıncına Bağlı Stop Lambası</h3>
+            <p>
+              Araçta uygulanan fren basıncının şiddetine göre stop lambasının
+              parlaklığını veya yanıp sönme modunu ayarlayarak arkadan gelen
+              sürücüleri uyaran ve güvenliği artıran sistem.
+            </p>
+            <div class="project-tags">
+              <span>Donanım</span>
+              <span>Sensör Teknolojisi</span>
+              <span>Güvenlik</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrapper">
+            <img
+              src="images/proje3.jpg"
+              alt="Kişisel Portfolyo Web Sitesi"
+              onerror="this.src='https://placehold.co/600x380/0f766e/ccfbf1?text=Kisisel+Portfolyo'"
+            />
+          </div>
+          <div class="project-body">
+            <h3>3. Kişisel Portfolyo</h3>
+            <p>
+              Hazır framework kullanılmadan, tamamen saf HTML5, CSS3 ve
+              JavaScript ile geliştirilmiş; eğitim geçmişimi, projelerimi ve
+              doğrulamalı iletişim formunu içeren çok sayfalı web sitesi.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; <span id="currentYear"></span> Yaman Berk KAVAKLI | Salihli /
+          Manisa
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yaman Berk KAVAKLI | Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">Yaman Berk<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-content">
+          <p class="hero-tag">Merhaba, Ben</p>
+          <h1>Yaman Berk KAVAKLI</h1>
+          <h2 class="hero-subtitle">
+            Batman Üniversitesi Bilgisayar Mühendisliği 1. Sınıf Öğrencisi
+          </h2>
+          <p class="hero-desc">
+            Yazılım ve donanım teknolojilerine ilgi duyan, gerçek dünya
+            problemlerine pratik çözümler üreten bir mühendislik öğrencisiyim.
+            Web geliştirme ve gömülü sistem projeleri üzerinde çalışıyorum.
+          </p>
+          <div class="hero-buttons">
+            <a href="projects.html" class="btn btn-primary">Projelerimi Gör</a>
+            <a href="contact.html" class="btn btn-outline">İletişime Geç</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="images/profil.jpg"
+            alt="Yaman Berk KAVAKLI Profil Fotoğrafı"
+            onerror="this.src='https://placehold.co/360x360/083344/2dd4bf?text=YBK'"
+          />
+        </div>
+      </section>
+
+      <section class="skills-summary container">
+        <h2 class="section-title">Odak Alanlarım</h2>
+        <div class="grid-3">
+          <article class="info-box">
+            <h3>Web Teknolojileri</h3>
+            <p>
+              HTML5, CSS3 ve JavaScript kullanarak sıfırdan, özgün ve mobil
+              uyumlu web arayüzleri geliştiriyorum.
+            </p>
+          </article>
+          <article class="info-box">
+            <h3>Otomasyon & Barkod</h3>
+            <p>
+              Stok ve ürün takibini hızlandıran, kullanıcı dostu barkod okuma ve
+              kayıt sistemleri üzerine çalışıyorum.
+            </p>
+          </article>
+          <article class="info-box">
+            <h3>Elektronik & Güvenlik</h3>
+            <p>
+              Sensör verilerini işleyerek sürüş güvenliğini artıran fren basıncına
+              duyarlı akıllı aydınlatma gibi donanım projeleri tasarlıyorum.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; <span id="currentYear"></span> Yaman Berk KAVAKLI | Salihli /
+          Manisa
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
